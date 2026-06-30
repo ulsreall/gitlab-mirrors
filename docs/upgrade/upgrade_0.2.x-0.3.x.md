@@ -6,7 +6,7 @@ of gitlab in a production environment.  If you only have a single gitlab
 instance then follow these steps with care and at your own risk.
 
 gitlab-mirrors has been certified to use a new prerequisite library called
-[pyapi-gitlab](https://github.com/Itxaka/pyapi-gitlab) (formerly called
+[python-gitlab3](https://github.com/Itxaka/pyapi-gitlab) (formerly called
 python-gitlab).  Therefore you must install `pyapi-gitlab` before upgrading
 `gitlab-mirrors` to the latest edition.
 
